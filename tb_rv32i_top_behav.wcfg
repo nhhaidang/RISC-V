@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_rv32i_top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_rv32i_top" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="270.577 ns"></ZoomEndTime>
+      <Cursor1Time time="176.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="264"></NameColumnWidth>
+      <ValueColumnWidth column_width="74"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="1" />
+   <wvobject fp_name="group86" type="group">
+      <obj_property name="label">RV32I_TOP</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb_rv32i_top/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/rst_n" type="logic">
+         <obj_property name="ElementShortName">rst_n</obj_property>
+         <obj_property name="ObjectShortName">rst_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/instruction" type="array">
+         <obj_property name="ElementShortName">instruction[31:0]</obj_property>
+         <obj_property name="ObjectShortName">instruction[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/pc_value" type="array">
+         <obj_property name="ElementShortName">pc_value[31:0]</obj_property>
+         <obj_property name="ObjectShortName">pc_value[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/memory_read_data" type="array">
+         <obj_property name="ElementShortName">memory_read_data[31:0]</obj_property>
+         <obj_property name="ObjectShortName">memory_read_data[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/memory_write_commit" type="logic">
+         <obj_property name="ElementShortName">memory_write_commit</obj_property>
+         <obj_property name="ObjectShortName">memory_write_commit</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/reg_write_commit" type="logic">
+         <obj_property name="ElementShortName">reg_write_commit</obj_property>
+         <obj_property name="ObjectShortName">reg_write_commit</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/opcode" type="array">
+         <obj_property name="ElementShortName">opcode[6:0]</obj_property>
+         <obj_property name="ObjectShortName">opcode[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/rd" type="array">
+         <obj_property name="ElementShortName">rd[4:0]</obj_property>
+         <obj_property name="ObjectShortName">rd[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/rs1" type="array">
+         <obj_property name="ElementShortName">rs1[4:0]</obj_property>
+         <obj_property name="ObjectShortName">rs1[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/rs2" type="array">
+         <obj_property name="ElementShortName">rs2[4:0]</obj_property>
+         <obj_property name="ObjectShortName">rs2[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/funct3" type="array">
+         <obj_property name="ElementShortName">funct3[2:0]</obj_property>
+         <obj_property name="ObjectShortName">funct3[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/instr_valid" type="logic">
+         <obj_property name="ElementShortName">instr_valid</obj_property>
+         <obj_property name="ObjectShortName">instr_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/reg_write" type="logic">
+         <obj_property name="ElementShortName">reg_write</obj_property>
+         <obj_property name="ObjectShortName">reg_write</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/alu_src" type="logic">
+         <obj_property name="ElementShortName">alu_src</obj_property>
+         <obj_property name="ObjectShortName">alu_src</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/mem_read" type="logic">
+         <obj_property name="ElementShortName">mem_read</obj_property>
+         <obj_property name="ObjectShortName">mem_read</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/mem_write" type="logic">
+         <obj_property name="ElementShortName">mem_write</obj_property>
+         <obj_property name="ObjectShortName">mem_write</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/mem_to_reg" type="logic">
+         <obj_property name="ElementShortName">mem_to_reg</obj_property>
+         <obj_property name="ObjectShortName">mem_to_reg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/branch" type="logic">
+         <obj_property name="ElementShortName">branch</obj_property>
+         <obj_property name="ObjectShortName">branch</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/jump" type="logic">
+         <obj_property name="ElementShortName">jump</obj_property>
+         <obj_property name="ObjectShortName">jump</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/fence" type="logic">
+         <obj_property name="ElementShortName">fence</obj_property>
+         <obj_property name="ObjectShortName">fence</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/ecall" type="logic">
+         <obj_property name="ElementShortName">ecall</obj_property>
+         <obj_property name="ObjectShortName">ecall</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/ebreak" type="logic">
+         <obj_property name="ElementShortName">ebreak</obj_property>
+         <obj_property name="ObjectShortName">ebreak</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/branch_taken" type="logic">
+         <obj_property name="ElementShortName">branch_taken</obj_property>
+         <obj_property name="ObjectShortName">branch_taken</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/immediate" type="array">
+         <obj_property name="ElementShortName">immediate[31:0]</obj_property>
+         <obj_property name="ObjectShortName">immediate[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/rs1_data" type="array">
+         <obj_property name="ElementShortName">rs1_data[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rs1_data[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/rs2_data" type="array">
+         <obj_property name="ElementShortName">rs2_data[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rs2_data[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/alu_result" type="array">
+         <obj_property name="ElementShortName">alu_result[31:0]</obj_property>
+         <obj_property name="ObjectShortName">alu_result[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/writeback_data" type="array">
+         <obj_property name="ElementShortName">writeback_data[31:0]</obj_property>
+         <obj_property name="ObjectShortName">writeback_data[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/memory_address" type="array">
+         <obj_property name="ElementShortName">memory_address[31:0]</obj_property>
+         <obj_property name="ObjectShortName">memory_address[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/memory_write_data" type="array">
+         <obj_property name="ElementShortName">memory_write_data[31:0]</obj_property>
+         <obj_property name="ObjectShortName">memory_write_data[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/branch_target" type="array">
+         <obj_property name="ElementShortName">branch_target[31:0]</obj_property>
+         <obj_property name="ObjectShortName">branch_target[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/jump_target" type="array">
+         <obj_property name="ElementShortName">jump_target[31:0]</obj_property>
+         <obj_property name="ObjectShortName">jump_target[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/memory_funct3" type="array">
+         <obj_property name="ElementShortName">memory_funct3[2:0]</obj_property>
+         <obj_property name="ObjectShortName">memory_funct3[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/zero_flag" type="logic">
+         <obj_property name="ElementShortName">zero_flag</obj_property>
+         <obj_property name="ObjectShortName">zero_flag</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/neg_flag" type="logic">
+         <obj_property name="ElementShortName">neg_flag</obj_property>
+         <obj_property name="ObjectShortName">neg_flag</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/carry_flag" type="logic">
+         <obj_property name="ElementShortName">carry_flag</obj_property>
+         <obj_property name="ObjectShortName">carry_flag</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/overflow_flag" type="logic">
+         <obj_property name="ElementShortName">overflow_flag</obj_property>
+         <obj_property name="ObjectShortName">overflow_flag</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/pass_cnt" type="array">
+         <obj_property name="ElementShortName">pass_cnt[31:0]</obj_property>
+         <obj_property name="ObjectShortName">pass_cnt[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_rv32i_top/fail_cnt" type="array">
+         <obj_property name="ElementShortName">fail_cnt[31:0]</obj_property>
+         <obj_property name="ObjectShortName">fail_cnt[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>
